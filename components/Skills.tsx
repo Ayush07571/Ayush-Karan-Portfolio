@@ -83,7 +83,7 @@ const CATEGORIES: SkillCategory[] = [
 
 const RAW_SKILLS_JSON = {
   developer: "Ayush Karan",
-  degree: "B.Tech CSE (Cloud Computing & Automation)",
+  degree: "B.Tech CSE (Cloud Computing & Automation) [2024 - 2028]",
   institution: "VIT Bhopal University",
   contact: {
     email: "ayushkaran328@gmail.com",
@@ -96,11 +96,15 @@ const RAW_SKILLS_JSON = {
     ai_automation: ["n8n (workflow automation)", "prompt engineering", "Speckit"],
     tools_platforms: ["Git", "GitHub", "Vercel", "MongoDB", "AWS (fundamentals)"],
   },
+  certifications: [
+    "The Bits and Bytes of Computer Networking - Google (Coursera, Dec '25)",
+  ],
   experience_highlights: [
     "Web Development & SEO Intern @ Ripplica (Sep '26 - Present)",
     "Software Development Intern @ Datatrack (Mar '26 - Jun '26)",
     "Software Development Intern @ Quantumard (Dec '25 - Feb '26)",
     "Tech Team Co-Lead & Founder @ EvolVIT Club (VIT Bhopal's 100th Official Club)",
+    "Tech Team Co-Lead @ FinTech Club (Nov '25 - Oct '26)",
   ],
 };
 

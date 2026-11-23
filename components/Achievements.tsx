@@ -22,12 +22,12 @@ const ACHIEVEMENTS: Achievement[] = [
     desc: "First place team award for constructing AI applications leveraging Google Crowdsource API.",
   },
   {
-    title: "NPTEL Elite Certification",
-    issuer: "IIT Patna",
-    badge: "Top 5% Score",
-    color: "text-accent-purple border-accent-purple/40 bg-accent-purple/15",
+    title: "HackerRank 3★ Python Badge",
+    issuer: "HackerRank",
+    badge: "3★ Specialist Rating",
+    color: "text-accent-emerald border-accent-emerald/40 bg-accent-emerald/15",
     icon: Award,
-    desc: "Elite certificate in Cloud Computing & Distributed Systems from IIT Patna with top 5% national ranking.",
+    desc: "Earned 3-star Python specialist badge demonstrating problem-solving capabilities, algorithm logic, and data handling.",
   },
   {
     title: "Founder — EvolVIT Club",
@@ -49,9 +49,9 @@ const ACHIEVEMENTS: Achievement[] = [
 
 const TICKER_ITEMS = [
   "Winner — AI-ZEN Hackathon (Google Crowdsource)",
-  "IIT Patna NPTEL Elite — Cloud Computing & Distributed Systems (Top 5%)",
+  "The Bits and Bytes of Computer Networking — Google Coursera",
   "Founder — EvolVIT, VIT Bhopal's 100th Official Club",
-  "Hacktoberfest Open Source Contributor — All 4 Levels Merged",
+  "Hacktoberfest 2024 Contributor — All 4 Levels Merged",
   "HackerRank — 3★ Python Specialist Badge",
 ];
 
@@ -77,7 +77,7 @@ export default function Achievements() {
         <Reveal>
           <div className="flex items-center gap-2">
             <span className="font-sans text-xs font-semibold uppercase tracking-widest text-accent-cyan">
-              05 &bull; Honors &amp; Certifications
+              06 &bull; Honors &amp; Achievements
             </span>
             <div className="h-[1px] flex-1 bg-line" />
           </div>

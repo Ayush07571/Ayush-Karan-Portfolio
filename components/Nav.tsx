@@ -12,6 +12,7 @@ const LINKS = [
   { href: "#experience", label: "experience" },
   { href: "#projects", label: "projects" },
   { href: "#skills", label: "skills" },
+  { href: "#certifications", label: "certifications" },
   { href: "#achievements", label: "achievements" },
   { href: "#contact", label: "contact" },
 ];
@@ -76,7 +77,7 @@ export default function Nav({ onOpenTerminal }: NavProps) {
           </a>
 
           {/* Desktop Nav Links */}
-          <nav className="hidden items-center gap-6 font-sans text-xs text-muted md:flex">
+          <nav className="hidden items-center gap-4 lg:gap-6 font-sans text-xs text-muted md:flex">
             {LINKS.map((l) => {
               const isCurrent = activeSection === l.href.substring(1);
               return (

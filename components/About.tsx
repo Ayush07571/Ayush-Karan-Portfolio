@@ -29,7 +29,7 @@ export default function About() {
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-line bg-panel-light px-3 py-1 font-sans text-xs font-semibold text-accent-purple w-fit">
                   <GraduationCap className="h-3.5 w-3.5 shrink-0" />
-                  <span>B.Tech CSE &bull; Cloud &amp; Automation &apos;26</span>
+                  <span>B.Tech CSE &bull; Cloud Computing &amp; Automation &apos;24 &mdash; &apos;28</span>
                 </span>
                 <span className="font-sans text-xs font-medium text-muted">VIT Bhopal University</span>
               </div>
@@ -117,21 +117,21 @@ export default function About() {
               <div className="mt-5 space-y-4">
                 <div className="rounded-xl border border-line bg-panel-light/70 p-4">
                   <div className="flex flex-wrap items-center justify-between gap-1">
-                    <h4 className="font-sans text-sm font-bold text-ivory">Tech Co-Lead &amp; Founder &bull; EvolVIT Club</h4>
+                    <h4 className="font-sans text-sm font-bold text-ivory">Tech Team Co-Lead &amp; Founder &bull; EvolVIT Club</h4>
                     <span className="font-sans text-[10px] font-semibold rounded bg-accent-purple/20 px-2 py-0.5 text-accent-purple">100th Official Club</span>
                   </div>
                   <p className="mt-2 text-xs text-muted leading-relaxed">
-                    Founded VIT Bhopal&apos;s 100th official club. Currently Tech Team Co-Lead mentoring members on web &amp; automation projects; launched EvolVIT Internship Program &amp; Idea2Industry initiative.
+                    Tech Team Co-Lead (Sep &apos;26 &ndash; Present) mentoring members on web &amp; automation projects. Founded VIT Bhopal&apos;s 100th official club (Oct &apos;25 &ndash; Aug &apos;26), launched EvolVIT Internship Program and led Idea2Industry initiative.
                   </p>
                 </div>
 
                 <div className="rounded-xl border border-line bg-panel-light/70 p-4">
                   <div className="flex flex-wrap items-center justify-between gap-1">
                     <h4 className="font-sans text-sm font-bold text-ivory">Tech Team Co-Lead &bull; FinTech Club</h4>
-                    <span className="font-sans text-[10px] font-semibold rounded bg-accent-cyan/20 px-2 py-0.5 text-accent-cyan">Promoted</span>
+                    <span className="font-sans text-[10px] font-semibold rounded bg-accent-cyan/20 px-2 py-0.5 text-accent-cyan">Nov &apos;25 — Oct &apos;26</span>
                   </div>
                   <p className="mt-2 text-xs text-muted leading-relaxed">
-                    Promoted from Core Member to Tech Team Co-Lead based on technical contributions; mentoring members and leading FinTech web projects.
+                    Promoted from Core Member (Nov &apos;24 &ndash; Nov &apos;25) to Tech Team Co-Lead based on technical contributions and project leadership; mentored club members and led development of FinTech web projects through Oct &apos;26.
                   </p>
                 </div>
               </div>

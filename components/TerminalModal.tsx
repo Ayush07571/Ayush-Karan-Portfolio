@@ -56,9 +56,10 @@ export default function TerminalModal({ isOpen, onClose }: TerminalModalProps) {
             <p className="text-ivory font-bold">Available Commands:</p>
             <p><span className="text-accent-purple font-mono font-bold">bio</span> — Summary &amp; Background overview</p>
             <p><span className="text-accent-cyan font-mono font-bold">experience</span> — Internships (Ripplica, Datatrack &amp; Quantumard)</p>
+            <p><span className="text-accent-emerald font-mono font-bold">certifications</span> — Google Bits &amp; Bytes Networking &amp; Elite credentials</p>
             <p><span className="text-accent-amber font-mono font-bold">leadership</span> — EvolVIT Co-Lead &amp; Founder, FinTech Co-Lead</p>
             <p><span className="text-accent-amber font-mono font-bold">achievements</span> — Hackathons, NPTEL Elite &amp; Badges</p>
-            <p><span className="text-accent-purple font-mono font-bold">education</span> — B.Tech CSE (VIT Bhopal, CGPA 9.10), Schooling</p>
+            <p><span className="text-accent-purple font-mono font-bold">education</span> — B.Tech CSE (VIT Bhopal &apos;24–&apos;28), Schooling</p>
             <p><span className="text-accent-cyan font-mono font-bold">skills</span> — Technical Stack (Languages, Frameworks, SEO, AI &amp; Tools)</p>
             <p><span className="text-accent-emerald font-mono font-bold">projects</span> — Featured web apps &amp; n8n AI systems</p>
             <p><span className="text-accent-amber font-mono font-bold">contact</span> — Email, LinkedIn &amp; GitHub links</p>
@@ -112,10 +113,33 @@ export default function TerminalModal({ isOpen, onClose }: TerminalModalProps) {
               <p className="text-muted">• Founder &amp; Student Coordinator (Oct &apos;25 – Aug &apos;26): Founded VIT Bhopal&apos;s 100th official club, launched EvolVIT Internship Program &amp; Idea2Industry initiative.</p>
             </div>
             <div>
-              <p className="text-accent-cyan font-bold">2. Tech Team Co-Lead — FinTech Club, VIT Bhopal University <span className="text-muted font-normal">(Nov &apos;25 – Present)</span></p>
+              <p className="text-accent-cyan font-bold">2. Tech Team Co-Lead — FinTech Club, VIT Bhopal University <span className="text-muted font-normal">(Nov &apos;25 – Oct &apos;26)</span></p>
               <p className="text-muted">• Promoted from Core Member (Nov &apos;24 – Nov &apos;25) to Tech Team Co-Lead based on technical contributions and project leadership.</p>
-              <p className="text-muted">• Mentor club members and lead development of FinTech web projects, ensuring code quality and timely delivery.</p>
+              <p className="text-muted">• Mentored club members and led development of FinTech web projects, ensuring code quality and timely delivery.</p>
             </div>
+          </div>
+        );
+        break;
+
+      case "certifications":
+      case "certs":
+      case "certificate":
+        response = (
+          <div className="space-y-1.5 text-xs">
+            <p className="text-accent-cyan font-bold">The Bits and Bytes of Computer Networking — Google (Coursera) <span className="text-muted font-normal">(Dec &apos;25)</span></p>
+            <p className="text-muted">• Authorized by Google, certified by Amanda Brophy (Global Director of Google Career Certificates).</p>
+            <p className="text-muted">• Covers full 5-layer network model, TCP/IP, UDP, DNS, DHCP, routing protocols, and diagnostic tools.</p>
+            <p className="text-muted">
+              • Verify:{" "}
+              <a
+                href="https://www.coursera.org/account/accomplishments/verify/S07QS76CK60H"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-accent-purple underline font-mono"
+              >
+                coursera.org/verify/S07QS76CK60H
+              </a>
+            </p>
           </div>
         );
         break;
@@ -148,7 +172,7 @@ export default function TerminalModal({ isOpen, onClose }: TerminalModalProps) {
           <div className="space-y-2 text-xs">
             <div>
               <p className="text-accent-purple font-bold">1. VIT Bhopal University, Sehore <span className="text-muted font-normal">(Sep &apos;24 – 2028)</span></p>
-              <p className="text-ivory">B.Tech CSE (Cloud Computing &amp; Automation) — <span className="text-accent-cyan font-mono font-bold">CGPA: 9.10</span></p>
+              <p className="text-ivory">B.Tech CSE (Cloud Computing &amp; Automation)</p>
             </div>
             <div>
               <p className="text-accent-cyan font-bold">2. DAV Kapildev Public School, Ranchi <span className="text-muted font-normal">(2021 – 2023)</span></p>
@@ -292,7 +316,7 @@ export default function TerminalModal({ isOpen, onClose }: TerminalModalProps) {
 
         {/* Quick Action Chips */}
         <div className="flex items-center gap-2 overflow-x-auto p-2.5 sm:p-3 border-b border-line bg-ink/50 no-scrollbar font-mono text-[11px]">
-          {["help", "bio", "experience", "leadership", "achievements", "education", "skills", "projects", "contact", "resume", "hire", "clear"].map((c) => (
+          {["help", "bio", "experience", "certifications", "leadership", "achievements", "education", "skills", "projects", "contact", "resume", "hire", "clear"].map((c) => (
             <button
               key={c}
               onClick={() => runCommand(c)}
